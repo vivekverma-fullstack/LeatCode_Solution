@@ -9,7 +9,7 @@ class Solution {
                 miss += nums[i];
                 i++;
             } else {
-                miss += miss; // Patch `miss` greedily
+                miss += miss;
                 patches++;
             }
         }
